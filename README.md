@@ -80,6 +80,5 @@ The project was undertaken to develop practical skills in data cleaning, explora
 
 Potential extensions include incorporating population weights, examining industry-level unemployment differences and applying statistical modelling to investigate relationships between demographic characteristics and unemployment.
 
-## Project Type
 
-Independent Python Data Analysis Project | Exploratory Data Analysis | Labour Economics
+
